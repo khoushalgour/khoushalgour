@@ -2,7 +2,7 @@
 
 🎓 B.Tech Computer Science and Engineering Student  
 🏫 K.R. Mangalam University, Gurugram  
-📅 Batch: 2024–2028
+📅 Batch: 2026–2030
 
 I'm a beginner developer building my programming and problem-solving skills through coursework, practical projects and continuous learning.
 
